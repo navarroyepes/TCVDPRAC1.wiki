@@ -10,13 +10,16 @@ El presente proyecto se enmarca como la primera práctica de la asignatura "Tipo
 
 ### Ficheros
 
-    LICENSE.md:
-    Tipo de licencia escogido para el presente proyecto.
-
     code/code.py:
     Código en lenguaje Python utilizado para el proceso de _web scraping_ y la generación de un archivo CSV a partir de dicho proceso.
 
-    README.pdf:
+    code/polls.ipynb:
+    Código en formato Jupyter Notebook que recoge el anterior y que crea un gráfico representativo del dataset.
+
+    graf.png:
+    Gráfico representativo del dataset. 
+
+    respuestas.pdf:
     Documento con las respuestas planteadas en el enunciado de la presente prática.
 
     polls.csv:
